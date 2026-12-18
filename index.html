@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>MyTube</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json"></head>
+<body>
+<header><div class="logo">My<span>Tube</span></div><span class="test-logo">🎅test</span><button id="settingsBtn">⚙</button><button id="infoBtn">ℹ️</button></header>
+<button id="addBtn">+ Добавить</button>
+<input id="urlInput" type="text" placeholder="Вставь ссылку..." style="width:100%;padding:12px;margin-top:8px;border-radius:8px;border:1px solid #303030;background:#1c1c1c;color:#fff;font-size:15px;">
+<button id="urlBtn" style="margin-top:8px;width:100%;">➕ Добавить по ссылке</button>
+
+
+<video id="player" controls></video>
+<div id="videoList"></div>
+<p id="nowPlaying">Видео не выбрано</p>
+
+<div id="settingsModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center; z-index:1000;">
+<div style="background:#222; padding:24px; border-radius:12px; width:80%; color:#fff;">
+<h2>Настройки</h2>
+<label>Тема:</label>
+<select id="themeSelect" style="width:100%; padding:10px; font-size:16px;">
+<option value="dark">Тёмная</option>
+<option value="light">Светлая</option>
+</select>
+<label>Громкость:</label>
+<input type="range" id="volSlider" min="0" max="100" value="80" style="width:100%;">
+<button id="closeSettings" style="background:#ff0000; color:#fff; border:none; padding:14px; width:100%; font-size:18px; border-radius:8px;">Закрыть</button>
+</div>
+</div>
+
+<script src="list.js"></script>
+<script src="menu.js"></script>
+<div id="infoModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);justify-content:center;align-items:center;z-index:1000;"><div style="background:#1c1c1c;padding:24px;border-radius:16px;width:85%;max-width:400px;color:#fff;"><h2 style="margin-top:0;">ℹ️ Какие ссылки работают</h2><p style="font-size:14px;line-height:1.6;color:#ccc;">✅ Прямые ссылки на видеофайлы:<br><code>.mp4, .webm, .mov</code><br><br>✅ Rutube:<br><code>rutube.ru/video/...</code><br><br>❌ YouTube — пока не поддерживается<br><br>Просто вставь ссылку в поле и нажми «Добавить по ссылке»</p><button id="closeInfo" style="background:#ff0000;color:#fff;border:none;padding:14px;width:100%;font-size:17px;border-radius:24px;font-weight:bold;">Понятно</button></div></div><script src="url.js"></script><script src="info.js"></script></body>
+</html>
